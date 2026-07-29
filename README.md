@@ -45,16 +45,6 @@ Implements serial transmission using an FSM consisting of:
 - Parity State
 - Stop Bit State
 
-#### ASMD Chart
-
-> **Include TX ASMD diagram here**
-
-```markdown
-![UART TX ASMD](docs/images/uart_tx_asmd.png)
-```
-
----
-
 ### 3. UART Receiver (`uart_rx.v`)
 
 Implements serial reception using 16× oversampling and FSM-based control:
@@ -64,16 +54,6 @@ Implements serial reception using 16× oversampling and FSM-based control:
 - Data Reception
 - Parity Checking
 - Stop Bit Detection
-
-#### ASMD Chart
-
-> **Include RX ASMD diagram here**
-
-```markdown
-![UART RX ASMD](docs/images/uart_rx_asmd.png)
-```
-
----
 
 ### 4. Baud Rate Generator (`timer_input.v`)
 
